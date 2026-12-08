@@ -2,15 +2,9 @@
    If you want to learn more about writing documentation, please check out: http://docs.plone.org/about/documentation_styleguide_addons.html
    This text does not appear on pypi or github. It is a comment.
 
-==============================================================================
+==========================
 collective.revisionmanager
-==============================================================================
-
-.. image:: https://img.shields.io/pypi/v/collective.revisionmanager.svg
-    :target: https://pypi.python.org/pypi/collective.revisionmanager
-
-.. image:: https://img.shields.io/coveralls/collective/collective.revisionmanager/master.svg
-    :target: https://coveralls.io/r/collective/collective.revisionmanager
+==========================
 
 collective.revisionmanager is a Plone add-on that lets you manage Products.CMFEditions histories.
 It can be used with Plone 6.0, 5.2, 5.1, 5.0 (untested) and Plone 4.3.
