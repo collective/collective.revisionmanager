@@ -3,4 +3,7 @@
 # See the inline comments on how to expand/tweak this configuration file
 [meta]
 template = "default"
-commit-id = "2.10.0"
+commit-id = "2.13.2"
+
+[tox]
+test_matrix = {"6.2" = ["*"], "6.3" = ["*"]}
