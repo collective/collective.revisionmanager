@@ -43,9 +43,9 @@ class TestHistoriesView(unittest.TestCase):
         html = view()
         self.assertIn("<td>2 (0)</td>", html)
         size = "4 kB"
-        self.assertIn(f'<td align="right">{size}</td>', html)
+        self.assertIn(f'<td align="right" >{size}</td>', html)
         self.assertIn(
-            '<a href="http://nohost/plone/some-document">/some-document</a>', html
+            '<a href="http://nohost/plone/some-document" >/some-document</a>', html
         )
         self.doc1.text = RichTextValue("Changed!", "text/plain", "text/html")
         modified(self.doc1)
@@ -54,7 +54,7 @@ class TestHistoriesView(unittest.TestCase):
         self.assertEqual(view.batch[0]["length"], 3)
         self.assertIn("<td>3 (0)</td>", html)
         size = "6 kB"
-        self.assertIn(f'<td align="right">{size}</td>', html)
+        self.assertIn(f'<td align="right" >{size}</td>', html)
 
     def test_view_is_protected(self):
         from AccessControl import Unauthorized
